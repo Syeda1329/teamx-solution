@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&display=swap');
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #070322;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+   font-family: "Alexandria", sans-serif;
+}
+.border-gradient {
+  border: 1px solid transparent;
+  border-image: linear-gradient(90deg, rgba(255,255,255,0.4), rgba(255,255,255,0.4)) 1;
+}
+.testimonials:before {
+    background-image: linear-gradient(rgba(7, 3, 34, .945) 40%, rgba(237, 221, 83, 0) 100%);
+    top: 0;
+}
+.testimonials:before{
+    content: "";
+    z-index: 50;
+    width: 100%;
+    height: 100px;
+    position: absolute;
+    left: 0;
+}
+.testimonials:after {
+    background-image: linear-gradient(360deg, rgba(7, 3, 34, .945) 40%, rgba(237, 221, 83, 0) 100%);
+   bottom: 0;
+}
+.testimonials:after{
+    content: "";
+    z-index: 50;
+    width: 100%;
+    height: 100px;
+    position: absolute;
+    left: 0;
+}
